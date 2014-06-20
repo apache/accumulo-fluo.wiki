@@ -4,6 +4,7 @@ Below are the tentative goals for future Accismus releases:
 
 ### 1.0.0-alpha
 * Complete features
+* Complete API
 * Write stress test application
 
 ### 1.0.0-beta
@@ -15,3 +16,4 @@ Below are the tentative goals for future Accismus releases:
 * Run real world application at scale
 * Make improvements from real world application testing
 * Finalize API
+* Write documentation
