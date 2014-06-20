@@ -1,4 +1,3 @@
-## Roadmap
 
 Below are the tentative goals for future Accismus releases:
 
