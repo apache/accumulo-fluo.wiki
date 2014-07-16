@@ -1,5 +1,4 @@
-
-Below are the tentative goals for future Accismus releases:
+Below are the tentative goals for future Fluo releases:
 
 ### 1.0.0-alpha
 * Complete features
