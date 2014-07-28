@@ -20,7 +20,8 @@ git push -f
 * Send a pull request to merge `fluo-<issue#>` into master
 * Another collaborator will review your pull request and add any comments to your code.
  * Reviewers should make comments at bottom of the pull request or in "Files Changed".  Avoid commenting on commits as these comments will disappear if the branch is rebased as rebasing generates new commits for the pull request.
- * Push any changes from the review to the branch as new commit.
-* When the review process is finished, a reviewer should comment with a +1.  All commits on the branch should be squashed into one and merged into master by the reviewer.
+ * Push any changes from the review to the branch as new commits so the reviewer only needs to review new changes.
+ * Repeat this process until a reviewer comments with a +1.
+* When the review process is finished, all commits on the branch of the pull request should be squashed into one by the developer.  The reviewer should then merge the pull request.
 [1]: https://github.com/fluo-io/fluo/issues
 [2]: https://github.com/fluo-io/fluo
