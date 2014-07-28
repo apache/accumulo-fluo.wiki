@@ -5,6 +5,9 @@ Follow the workflow below to make a contribution:
 * Create an [issue][1] that describes the work.
 * Fork [Fluo][2]
 * Create a branch named `fluo-<issue#>`
+```
+git checkout -b fluo-<issue#>
+```
 * Do work and commit to your branch.
 * If your branch becomes stale, rebase it to master.
 ```
