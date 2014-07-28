@@ -25,6 +25,6 @@ git push -f
  * Reviewers should make comments at bottom of the pull request or in "Files Changed".  Avoid commenting on commits as these comments will disappear if the branch is rebased as rebasing generates new commits for the pull request.
  * Push any changes from the review to the branch as new commits so the reviewer only needs to review new changes.
  * Repeat this process until a reviewer comments with a +1.
-* When the review process is finished, all commits on the branch of the pull request should be squashed into one by the developer.  The reviewer should then merge the pull request.
+* When the review process is finished, all commits on the branch of the pull request should be rebased into one by the developer.  The reviewer should then merge the pull request.
 [1]: https://github.com/fluo-io/fluo/issues
 [2]: https://github.com/fluo-io/fluo
