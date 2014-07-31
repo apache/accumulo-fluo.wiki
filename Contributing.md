@@ -28,3 +28,15 @@ git push -f
 * When the review process is finished, all commits on the branch of the pull request should be rebased into one by the developer.  The reviewer should then merge the pull request.
 [1]: https://github.com/fluo-io/fluo/issues
 [2]: https://github.com/fluo-io/fluo
+
+
+Coding guidelines:
+* Make sure your imports look like the block below. This can be done using ```Window -> Preferences -> Java -> Organize Imports``` in Eclipse and ```Preferences -> Code Style -> Java -> Imports``` in Intelli-J.
+```
+java.
+javax.
+<blank line>
+<all other non-static imports in alphabetical order>
+<blank line>
+<static imports in alphabetical order>
+```  
