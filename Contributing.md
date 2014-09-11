@@ -12,7 +12,7 @@ git checkout -b fluo-<issue#>
 * If your branch becomes stale, rebase it to master.
 ```
 git checkout master
-git pull
+git pull upstream master
 git checkout mybranch
 git rebase master
 # follow instructions to resolve conflicts
