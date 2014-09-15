@@ -53,3 +53,4 @@ javax.
 <blank line>
 <static imports in alphabetical order>
 ```  
+* Use the diamond operator.  Eclipse can give you a warning if you don't use it.  Edit ```Preferences -> Java -> Errors/Warnings -> Generic Types``` and change ```Redundant type arguments (1.7 or higher)``` to Warning
