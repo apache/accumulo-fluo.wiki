@@ -53,4 +53,9 @@ javax.
 <blank line>
 <static imports in alphabetical order>
 ```  
-* Use the diamond operator.  Eclipse can give you a warning if you don't use it.  Edit ```Preferences -> Java -> Errors/Warnings -> Generic Types``` and change ```Redundant type arguments (1.7 or higher)``` to Warning
+* Use the diamond operator. 
+* Configure Eclipse to provide warnings (Edit ```Preferences -> Java -> Errors/Warnings```) for the following:
+ * Redundant type arguments (1.7 or higher)
+ * Missing @Override annotations
+ * Potential resource leak
+
