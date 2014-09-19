@@ -1,6 +1,4 @@
-**NOTE - text below is just a start. feel free to modify**
-
- 1. Branch the snapshot and call the branch <version#>-RC#
+ 1. Branch master (or the current snapshot) and call the branch <version#>-RC#
  2. Verify all tests pass 
  3. Go through github and create a CHANGES file to document each ticket #, type of ticket, and description.
  4. Prepare the release: ```mvn release:prepare -Prelease``` 
@@ -10,4 +8,4 @@
  7. Give enough time (Apache recommends 72 hours) for everyone to check out the distribution tarball from sonatype OSS and verify signatures, hashes, functional tests, etc...
  8. Upon a successful consensus, release the artifacts in Sonatype OSS. 
  9. Rename tag (delete/add) <version#>-rc# to <version#>
- 9. Merge RC branch into master (the version should have been adjusted by the mvn:release plugin already).
+ 9. Merge RC branch into master (or the next snapshot branch. The version should have been adjusted by the mvn:release plugin already).
