@@ -8,4 +8,5 @@
  7. Give enough time (Apache recommends 72 hours) for everyone to check out the distribution tarball from Sonatype OSS and verify signatures, hashes, functional tests, etc...
  8. Upon a successful consensus, release the artifacts in Sonatype OSS so that they get published in Maven Central. 
  9. Rename tag (delete/add) version#-rc# to version#
- 9. Merge RC branch into master (or the next snapshot branch. The version should have been adjusted by the mvn:release plugin already).
+ 10. Merge RC branch into master (or the next snapshot branch. The version should have been adjusted by the mvn:release plugin already).
+ 11. Delete RC branch
