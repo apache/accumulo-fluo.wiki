@@ -1,5 +1,3 @@
-## Steps for releasing Fluo
-
 **NOTE - text below is just a start. feel free to modify**
 
  1. Create new git branch if major release
