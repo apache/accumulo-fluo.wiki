@@ -1,6 +1,6 @@
 All contributions to [Fluo][2] should be reviewed by another collaborator and pass mvn verify.  Code reviews will be done via commenting on pull request.
 
-### Contribution Workflow
+### Contribution workflow
  
 * Create an [issue][1] that describes the work.
 * Fork [Fluo][2]
