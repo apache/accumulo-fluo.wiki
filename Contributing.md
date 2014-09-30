@@ -1,6 +1,6 @@
 All contributions to [Fluo][2] should be reviewed by another collaborator and pass mvn verify.  Code reviews will be done via commenting on pull request.
 
-Follow the workflow below to make a contribution:
+### Contribution Workflow
  
 * Create an [issue][1] that describes the work.
 * Fork [Fluo][2]
@@ -42,8 +42,10 @@ git commit
 [1]: https://github.com/fluo-io/fluo/issues
 [2]: https://github.com/fluo-io/fluo
 
+### Mailing list
+Fluo has a public mailing list which can be joined by sending an email to ```fluo-dev+subscribe@googlegroups.com```. Fluo discussion regarding issues and pull requests should remain on GitHub.  This email list is for announcing releases, organizing meet ups, or any discussion that doesn't make sense for GitHub.  
 
-Coding guidelines:
+### Coding guidelines
 * Make sure your imports look like the block below. This can be done using ```Window -> Preferences -> Java -> Organize Imports``` in Eclipse and ```Preferences -> Code Style -> Java -> Imports``` in Intelli-J.
 ```
 java.
