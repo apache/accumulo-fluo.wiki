@@ -9,3 +9,4 @@
  8. Upon a successful consensus, release the artifacts in Sonatype OSS so that they get published in Maven Central. 
  9. Create the released tag with released version # from the rc branch/tag.
  10. Delete RC branch/tag
+ 11. use ```javadoc:aggregate``` to create javadocs in ```target/site/apidocs``` and publish them to the site. This will generally be done for both the full docs and the api module.
