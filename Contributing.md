@@ -59,5 +59,4 @@ javax.
 * Configure Eclipse to provide warnings (Edit ```Preferences -> Java -> Errors/Warnings```) for the following:
  * Redundant type arguments (1.7 or higher)
  * Missing @Override annotations
- * Potential resource leak
 
