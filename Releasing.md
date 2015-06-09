@@ -53,7 +53,8 @@ When consensus has been reached on a release candidate, follow the steps below t
  2. Create a signed tag for the release from the chosen RC tag and push to upstream repo:
 
   ```bash
-  # Create signed tag from RC2 tag.  You may need to use -u <key-id> to specify GPG key
+  # Create signed tag from RC2 tag.
+  # You may need to use -u <key-id> to specify GPG key
   git tag -s 1.0.0-beta-1 1.0.0-beta-1-RC2
   # Push signed tag to upstream repo
   git push upstream 1.0.0-beta-1
