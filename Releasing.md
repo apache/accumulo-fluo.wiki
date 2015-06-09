@@ -31,6 +31,8 @@ Next, repeat the steps below until a good release candidate (RC) is found:
  2. Prepare the release which will verify that all tests pass: ```mvn release:prepare``` 
 
  3. Perform the release: ```mvn release:perform```
+    * This step will create a staging repository viewable only to you when login to https://oss.sonatype.org/#stagingRepositories
+    * When `release:perform` finishes, you will need to close the staging repository to make it viewable to anyone at https://oss.sonatype.org/content/repositories/iofluo-REPO_ID
 
  4. Create an RC tag (i.e `<version#>-<rc#>`) from the tag created by the release plugin (a branch could work instead of a tag but the point is to remove the release tag because the codebase has not been released yet). This new branch/tag should have the non-snapshot version in the poms.  The RC tag can be pushed to a fork for others to view.
 
