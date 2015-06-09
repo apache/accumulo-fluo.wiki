@@ -26,7 +26,7 @@ Before starting the release process below, the following tasks should be complet
 
 Next, repeat the steps below until a good release candidate (RC) is found:
 
- 1. Branch master (or the current snapshot) and call the branch nextVersion#-SNAPSHOT
+ 1. Branch master (or the current snapshot) and call the branch `<releaseVersion>-RC`
 
  2. Verify all tests pass 
  
