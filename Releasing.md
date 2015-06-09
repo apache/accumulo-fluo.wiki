@@ -28,13 +28,15 @@ Next, repeat the steps below until a good release candidate (RC) is found:
 
  1. Branch master (or the current snapshot) and call the branch `<releaseVersion>-RC`
 
- 2. Prepare the release which will verify that all tests pass: ```mvn release:prepare``` 
+ 2. Except in Maven POMs (which will be updated by the next step), change any version references in docs and code from `<releaseVersion>-SNAPSHOT` to `<releaseVersion>`.  Commit changes to branch.
 
- 3. Perform the release: ```mvn release:perform```
+ 3. Prepare the release which will verify that all tests pass: ```mvn release:prepare``` 
+
+ 4. Perform the release: ```mvn release:perform```
     * This step will create a staging repository viewable only to you when login to https://oss.sonatype.org/#stagingRepositories
     * When `release:perform` finishes, you will need to close the staging repository to make it viewable to anyone at https://oss.sonatype.org/content/repositories/iofluo-REPO_ID
 
- 4. Create an RC tag (i.e `<version#>-<rc#>`) from the tag created by the release plugin (a branch could work instead of a tag but the point is to remove the release tag because the codebase has not been released yet). This new branch/tag should have the non-snapshot version in the poms.  The RC tag can be pushed to a fork for others to view.
+ 5. Create an RC tag (i.e `<version#>-<rc#>`) from the tag created by the release plugin (a branch could work instead of a tag but the point is to remove the release tag because the codebase has not been released yet). This new branch/tag should have the non-snapshot version in the poms.  The RC tag can be pushed to a fork for others to view.
 
   ```bash
   # Creates 1.0.0-beta-1-RC1 from 1.0.0-beta-1 
@@ -44,9 +46,9 @@ Next, repeat the steps below until a good release candidate (RC) is found:
   # Push RC tag to fork
   git push origin 1.0.0-beta-1-RC1
   ```
- 5. The artifacts will be staged in nexus OSS. Send a message to the devs to let them know a release is staged. 
+ 6. The artifacts will be staged in nexus OSS. Send a message to the devs to let them know a release is staged. 
 
- 6. Give enough time (Apache recommends 72 hours) for everyone to check out the distribution tarball from Sonatype OSS and verify signatures, hashes, functional tests, etc... Sonatype OSS does have it's own validation of the artifacts which includes verifying a valid GPG signature, though I do not believe it verifies that it belonged to a trusted committer so that'll need to be done by other committers.
+ 7. Give enough time (Apache recommends 72 hours) for everyone to check out the distribution tarball from Sonatype OSS and verify signatures, hashes, functional tests, etc... Sonatype OSS does have it's own validation of the artifacts which includes verifying a valid GPG signature, though I do not believe it verifies that it belonged to a trusted committer so that'll need to be done by other committers.
 
 When consensus has been reached on a release candidate, follow the steps below to complete the release using the chosen RC:
 
