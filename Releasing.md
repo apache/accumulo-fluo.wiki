@@ -54,9 +54,18 @@ Next, repeat the steps below until a good release candidate (RC) is found:
 
 When consensus has been reached on a release candidate, follow the steps below to complete the release using the chosen RC:
 
- 1. [Release the artifacts] in Sonatype OSS so that they get published in Maven Central.  You can drop any staging repos for RCs that were not chosen. 
+ 1. Merge your RC branch into master and push those commits upstream.  Afterwards, you can delete your RC branch.
 
- 2. Create a signed tag for the release from the chosen RC tag and push to upstream repo:
+  ```bash
+  git checkout master
+  git merge 1.0.0-beta-RC
+  git push upstream master
+  git branch -d 1.0-0-beta-RC
+  ```
+
+ 2. [Release the artifacts] in Sonatype OSS so that they get published in Maven Central.  You can drop any staging repos for RCs that were not chosen. 
+
+ 3. Create a signed tag for the release from the chosen RC tag and push to upstream repo:
 
   ```bash
   # Create signed tag from RC2 tag.
@@ -66,9 +75,9 @@ When consensus has been reached on a release candidate, follow the steps below t
   git push upstream 1.0.0-beta-1
   ```
 
- 3.  Attach Fluo tarball to GitHub release page.
+ 4. Attach Fluo tarball to GitHub release page.
 
- 4. Remove all RC tags
+ 5. Remove all RC tags
 
   ```bash
   # Remove tag locally
@@ -76,9 +85,9 @@ When consensus has been reached on a release candidate, follow the steps below t
   # Remove tag on fork
   git push --delete origin 1.0.0-beta-1-RC1
   ```
- 5.  View the [website README] for instructions on how to generate Javadocs and documentation using the released tag.  Submit PR to the website repo to publish.
+ 6.  View the [website README] for instructions on how to generate Javadocs and documentation using the released tag.  Submit PR to the website repo to publish.
  
- 6.  Send an email to `fluo-dev@googlegroups.com` announcing new release.
+ 7.  Send an email to `fluo-dev@googlegroups.com` announcing new release.
 
 [website README]: https://github.com/fluo-io/fluo-io.github.io/blob/master/README.md
 [documentation]: http://central.sonatype.org/pages/apache-maven.html
