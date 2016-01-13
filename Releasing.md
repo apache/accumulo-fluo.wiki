@@ -3,16 +3,18 @@
 Before you can release Fluo, you will need to set up a GPG client, create a [sonatype account], and have another Fluo committer request to give you deployment access for the Fluo project on sonatype.  Once you have a sonatype account, you should add your account details to your Maven settings.xml in the following format:
 
 ```xml
-<server>
-  <id>sonatype-nexus-staging</id>
-  <username>USER</username>
-  <password>PASS</password>
-</server>
-<server>
-  <id>sonatype-nexus-snapshots</id>
-  <username>USER</username>
-  <password>PASS</password>
-</server>
+<servers>
+  <server>
+    <id>sonatype-nexus-staging</id>
+    <username>USER</username>
+    <password>PASS</password>
+  </server>
+  <server>
+    <id>sonatype-nexus-snapshots</id>
+    <username>USER</username>
+    <password>PASS</password>
+  </server>
+</servers>
 ```
 
 See this [documentation] for more information on setting up your environment.
