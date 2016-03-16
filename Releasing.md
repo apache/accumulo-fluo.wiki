@@ -25,6 +25,11 @@ Before starting the release process below, the following tasks should be complet
  
  * Create release notes for project website using GitHub issues.
  * Perform testing and document results
+ * Start a gpg-agent to cache your gpg key to avoid entering your passphrase multiple times.
+
+```
+gpg-agent --daemon --use-standard-socket
+```
 
 Next, repeat the steps below until a good release candidate (RC) is found:
 
