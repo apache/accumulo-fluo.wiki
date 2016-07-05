@@ -26,7 +26,8 @@ How has the project developed since the last report?
   
   We have moved our repos (Fluo, Fluo Recipes, and Fluo Website) to Apache infrastructure.
   Our website is now hosted by Apache (https://fluo.incubator.apache.org) and was updated
-  to reflect our incubation status.
+  to reflect our incubation status. We are working on refactoring our package names, build
+  tooling, and website, to reflect the Apache branding.
 
 Date of last release:
 
